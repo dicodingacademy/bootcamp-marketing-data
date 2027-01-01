@@ -1990,7 +1990,7 @@
           "iconKey": "certificate"
         }
       ],
-      "registrationDeadlineNote": "Pendaftaran dibuka hingga 31 Desember 2026",
+      "registrationDeadlineNote": "Pendaftaran dibuka hingga 6 Januari 2027",
       "originalPrice": "Rp14.000.000",
       "discountLabel": "Disc 60%",
       "finalPrice": "Rp5.600.000",
@@ -2164,7 +2164,7 @@
           "schedule": [
             {
               "label": "Pendaftaran",
-              "value": "Hingga 31 Desember 2026",
+              "value": "Hingga 6 Januari 2027",
               "iconKey": "calendar"
             },
             {
@@ -2183,7 +2183,7 @@
           "schedule": [
             {
               "label": "Pendaftaran",
-              "value": "Hingga 31 Desember 2026",
+              "value": "Hingga 6 Januari 2027",
               "iconKey": "calendar"
             },
             {
@@ -2233,7 +2233,7 @@
           "iconKey": "certificate"
         }
       ],
-      "registrationDeadlineNote": "Pendaftaran dibuka hingga 31 Desember 2026",
+      "registrationDeadlineNote": "Pendaftaran dibuka hingga 6 Januari 2027",
       "originalPrice": "Rp14.000.000",
       "discountLabel": "Disc 60%",
       "finalPrice": "Rp5.600.000",
@@ -2403,7 +2403,7 @@
           "schedule": [
             {
               "label": "Pendaftaran",
-              "value": "Hingga 31 Desember 2026",
+              "value": "Hingga 6 Januari 2027",
               "iconKey": "calendar"
             },
             {
@@ -2422,7 +2422,7 @@
           "schedule": [
             {
               "label": "Pendaftaran",
-              "value": "Hingga 31 Desember 2026",
+              "value": "Hingga 6 Januari 2027",
               "iconKey": "calendar"
             },
             {
